@@ -109,3 +109,9 @@ stays with the original site: they're for your own collection, not for redistrib
 Wikibooks recipes are CC BY-SA 4.0. Each one keeps its source URL, revision, and an attribution
 line, which `get_recipe` always shows. The cleaned-up text is an adaptation, so if you
 **redistribute** it (a public server, a published dataset), it must stay under CC BY-SA.
+
+## License
+
+The code is MIT; see [LICENSE](LICENSE). Recipe content is not covered by it: Wikibooks recipes,
+including the test pages in `internal/wikibooks/testdata`, are CC BY-SA 4.0, and recipes imported
+from other sites stay under their owners' copyright.
