@@ -1,0 +1,13 @@
+{{cookdp}} | [[:Cookbook:Dessert|Desserts]]
+
+An '''apple pie''' is a fruit [[Cookbook:Pie|pie]] (or ''tart'') in which the principal filling ingredient is [[Cookbook:Apple|apple]]s.  Pastry is generally used top-and-bottom, making a double-crust pie, the upper crust of which may be a pastry lattice woven of strips; exceptions are '''deep-dish apple pie''' with a top crust only, and open-face
+[[Cookbook:Tarte Tatin|Tarte Tatin]].
+
+Here are three variations on apple pie:
+#[[Cookbook:Apple Pie I|Apple Pie I]]: an apple pie recipe which suggests a variety of apples.
+#[[Cookbook:Apple Pie II|Apple Pie II]]: a recipe that uses the first one as a model; uses McIntosh apples exclusively.
+#[[Cookbook:Tarte Tatin|Tarte Tatin]]: an open-faced kind of apple pie.
+
+[[it:Libro di cucina/Ricette/Apple pie]]
+[[nl:Kookboek/Appeltaart]]
+[[pl:Książka kucharska/Szarlotka]]

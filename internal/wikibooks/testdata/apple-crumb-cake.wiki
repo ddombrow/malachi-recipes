@@ -1,0 +1,137 @@
+__NOTOC__
+{{recipe summary|category=Recipes for dessert|servings=18–24|time=60 minutes|difficulty=3|image=|energy=|note=}}{{recipe}}<nowiki>|</nowiki> [[Cookbook:Cuisine of Germany|Germany]] | [[Cookbook:Dessert|Dessert]]
+
+'''Apple crumb cake''' or '''apfelstreuselkuchen''' is a thin yellow cake with a thin layer of sliced apples and [[Cookbook:Streusel|streusel]] on top.  It is somewhat similar to [[Cookbook:Apple Crisp|apple crisp]] or [[Cookbook:Cobbler|apple cobbler]], except that the base is a cake. The flavor is mostly egg and butter, with a hint of vanilla; the strong cinnamon or mixed-spice flavors characteristic of US apple dishes are absent.
+
+To serve it, cut the cake into squares. Serve warm or at room temperature with coffee or hot tea. Optionally, add [[Cookbook:Vanilla|vanilla]] [[Cookbook:Vanilla Ice Cream|ice cream]] or [[Cookbook:Whipped Cream|whipped cream]]. This sheet cake can be made the day before and travels well, which makes it a good choice for [[Cookbook:Picnic|picnics]] and large gatherings.  
+
+== Ingredients ==
+This cake has three layers that are prepared separately. Three ingredients (butter, sugar, flour) appear in this list twice, because they are added in separate steps. 
+{| class="wikitable" style="background: none;color:inherit;"
+!Ingredient
+!Count
+!Volume
+!Weight
+|-
+| colspan="4" style="text-align: center; background: #f5f5f5;{{Text default color}};" |'''Streusel'''
+|-
+|[[Cookbook:Butter|Butter]],<ref name=":butter">Total amount of butter for whole recipe:  16 ounces (one pound, four sticks) or 475 grams</ref> cold
+|
+|¾ [[Cookbook:Cup|cup]]
+|175 [[Cookbook:Gram|g]]
+|-
+|White granulated [[Cookbook:Sugar|sugar]]<ref name=":sugar">Total amount of sugar for whole recipe:  1.75 cups or 425 grams</ref>
+|
+|½ cup
+|125 g
+|-
+|[[Cookbook:Cinnamon|Cinnamon]]
+|
+|1 [[Cookbook:Teaspoon|tsp]] (5 [[Cookbook:Milliliter|ml]])
+|2.5&nbsp;g
+|-
+|All-purpose [[Cookbook:Flour|flour]]<ref name=":flour">Total amount of flour for whole recipe:  6.25 cups or 750 grams</ref>
+|
+|2 cups
+|250 g
+|-
+| colspan="4" style="text-align: center; background: #f5f5f5;{{Text default color}};" |'''Filling'''
+|-
+|Large [[Cookbook:Apple|apples]]
+|3–4 [[Cookbook:Each|ea.]]
+|
+|
+|-
+| colspan="4" style="text-align: center; background: #f5f5f5;{{Text default color}};" |'''Cake'''
+|-
+|[[Cookbook:Butter|Butter]],<ref name=":butter" /> slightly softened
+|
+|1¼ cups
+|300 g
+|-
+|White granulated [[Cookbook:Sugar|sugar]]<ref name=":sugar" />
+|
+|1¼ cups
+|300 g
+|-
+|Vanilla extract
+|
+|1 [[Cookbook:Tablespoon|Tbsp]] (15 ml)
+|
+|-
+|[[Cookbook:Egg|Eggs]], at room temperature
+|6 ea.
+|
+|
+|-
+|[[Cookbook:Baking Powder|Baking powder]]
+|
+|1 tsp (5 ml)
+|
+|-
+|All-purpose [[Cookbook:Flour|flour]]<ref name=":flour" />
+|
+|4¼ cups
+|500 g
+|}
+
+<references />
+
+== Special equipment ==
+
+* Half-sheet baking pan (18x13 inches / 45x33 cm) OR two 9x13-inch/23x33-cm pans
+
+== Procedure ==
+
+=== Streusel topping ===
+[[File:09-crust_blended.jpg|alt=Butter and dry ingredients mixed together in a bowl.  The result is not a uniform texture. The largest lumps are a bit bigger than the size of a pea.|thumb|In Step 4, stop when the streusel mixture looks approximately like this. ]]
+
+# Use a pastry blender or a dinner knife to slice the 6 oz butter into pats. This step works best if the butter is cold.
+# Combine the sugar, cinnamon, and flour into a mixing bowl. Stir the dry ingredients briefly to mix.
+# Put the butter pieces into the bowl with the dry ingredients, and toss until the flour mixture has coated the pieces of butter.
+# Use a [[Cookbook:Pastry Blender|pastry blender]] (or a pair of dinner knives held side-by-side in the same hand) to cut the flour-coated butter into the dry ingredients. Stop when all the butter is smaller than a [[Cookbook:Pea|green pea]] (about 1 cm in diameter), but you can still see lumps of butter.
+# Set aside. This mixture can be covered and stored in the refrigerator for several days if necessary.
+
+=== Apples ===
+# Peel and core the apples.
+# Cut the apples into quarters, then cut each quarter into thin slices. You will need enough slices to make a single layer over the top of the cake.
+# Set aside. As the apples will be covered by streusel topping, it doesn't matter if they turn a little brown while you make the cake batter.
+
+=== Cake ===
+# Beat together the butter and sugar until light and fluffy. This step works best if the butter is slightly softened.
+# Beat in the vanilla and eggs, one at a time. Scrape the bottom of the bowl after beating in each egg.
+# Stir in the baking powder and flour.
+
+=== Bake ===
+[[File:Apple crumb cake - Apfelstreuselkuchen being prepared.png|thumb|Apples are laid in a single row, and then covered by streusel]]
+# Preheat [[Cookbook:Oven|oven]] to [[Cookbook:Oven Temperatures|350 °F (180 °C / gas mark 4 / moderate oven)]].
+# Optionally, line the pan(s) with [[Cookbook:Parchment Paper|parchment baking paper]]. Do not grease or flour the cake pan.
+# Spread the cake batter into the prepared pan.
+# Arrange a single layer of apple slices on top of the cake batter. Apples should cover the cake batter as much as possible, out to the edges of the pan. If you have enough apple slices and you want more apple in your cake, then it's okay to overlap them a little.
+# Sprinkle the streusel mixture on top of the apples. It should generously cover all of the apples.
+# [[Cookbook:Baking|Bake]] at [[Cookbook:Oven Temperatures|350]] [[Cookbook:Oven Temperatures|°F]] (190 °C) for about 40 minutes, until the apples are soft, the cake is cooked through, and the streusel is golden brown.
+
+== Notes, tips, and variations ==
+
+* Crisp apples, such as Braeburns, sweet Royal Galas, tart Granny Smiths, Honeycrisps, or tangy Newtown Pippins, are generally better for baking than mealy apples, such as Red Delicious. You can use a mix of apple types.
+* You can use gluten-free flour substitutes.
+* Avoid high-gluten bread flours.
+* Up to 25% of the flour in the cake batter can be replaced by almond flour or another finely ground nut flour.
+* Up to half of the white granulated sugar in the cake batter can be replaced by sugar substitutes. The same volume of brown sugar can be used instead of white sugar in the streusel mixture; this will change the overall flavor slightly.
+* This recipe can be cut in half or in thirds to make a smaller cake.  A half-recipe can be baked in a 9x13 cake pan; a third-recipe can be baked in a 9x9 square cake pan.
+[[Category:Recipes using apple]]
+[[Category:Baking recipes|{{PAGENAME}}]]
+[[Category:Vegetarian recipes|{{PAGENAME}}]]
+[[Category:Baking recipes]]
+[[Category:Recipes with metric units]]
+[[Category:Recipes for cake]]
+[[Category:Recipes using butter]]
+[[Category:Recipes using baking powder]]
+[[Category:Recipes using ground cinnamon]]
+[[Category:Recipes using egg]]
+[[Category:Recipes using all-purpose flour]]
+
+
+[[de:Kochbuch/ Apfelstreuselkuchen]]
+[[Category:Recipes using granulated sugar]]
+[[Category:Recipes for dessert]]

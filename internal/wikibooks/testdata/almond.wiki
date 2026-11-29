@@ -1,0 +1,56 @@
+__NOTOC__{{Ingredient summary
+| Image = [[File:Almonds macro 3.jpg|300px]]
+| Category = Nuts and seeds
+}}
+
+{{ingredient}} | [[Cookbook:Nut|Nuts]]
+
+The '''almond''' is a tree nut derived from the pit of a stone fruit related to the [[Cookbook:Plum|plum]], [[Cookbook:Cherry|cherry]], [[Cookbook:Peach|peach]], [[Cookbook:Apricot|apricot]], and [[Cookbook:Nectarine|nectarine]]. 
+
+== Varieties ==
+Currently the almond comes in two main cultivars: sweet almonds and bitter almonds.<ref>{{Cite web |title=Why Bitter Almonds Can't Be Sold Raw in the U.S. |url=https://www.thespruceeats.com/what-are-bitter-almonds-1806996 |access-date=2023-11-30 |website=The Spruce Eats |language=en}}</ref> Sweet almonds are mild in flavor and safe to consume raw. Bitter almonds contain precursor compounds to the poison cyanide, and they are not safe to consume raw in even moderate quantities.
+
+== Characteristics ==
+[[File:Almonds - in shell, shell cracked open, shelled, blanched.jpg|thumb|Almonds in various states of processing. From right to left, top to bottom: Whole in-shell, cracked, shelled, and blanched]]
+Whole almonds have a thick tan shell that must be removed to access the nut meat. The nut itself is teardrop-shaped and covered with a papery brown skin, with a dense texture and mild flavor.<ref name=":0">{{Cite book |last=The Culinary Institute of America (CIA) |first= |url=https://books.google.com/books?id=Jl0EEAAAQBAJ&newbks=0 |title=Baking and Pastry: Mastering the Art and Craft |date=2015-02-25 |publisher=John Wiley & Sons |isbn=978-0-470-92865-3 |language=en}}</ref> 
+
+Bitter almonds are aromatic but very bitter.
+
+== Processing ==
+The almond fruits are first shaken from the trees, and the fruit exterior is removed. The nuts in the shells are then dried before cracking and removal of the shell.<ref name=":4">{{Cite book |last=Davidson |first=Alan |url=http://www.oxfordreference.com/view/10.1093/acref/9780199677337.001.0001/acref-9780199677337 |title=The Oxford Companion to Food |date=2014-01-01 |publisher=Oxford University Press |isbn=978-0-19-967733-7 |editor-last=Jaine |editor-first=Tom |doi=10.1093/acref/9780199677337.001.0001}}</ref> At this point, the almonds can be consumed, but they may also be processed in a variety of ways.
+
+If destined for whole consumption as a snack, the almonds may be [[Cookbook:Roasting|roasted]] and seasoned. The papery brown skin can be removed to yield blanched almonds, which are slightly milder and have less visual contrast. The nuts can be cut up in many ways, including sliced (flaked), slivered, and chopped. They can also be ground to make [[Cookbook:Almond Flour|almond meal/flour]].<ref>{{Cite book |last=Gisslen |first=Wayne |url=https://books.google.com/books?id=KGjpCgAAQBAJ&newbks=0&hl=en |title=Professional Baking |date=2016-09-21 |publisher=John Wiley & Sons |isbn=978-1-119-14844-9 |language=en}}</ref> To make [[Cookbook:Almond Paste|almond paste]] and [[Cookbook:Marzipan|marzipan]], the almonds are ground with water and sugar.<ref name=":4" /><gallery mode="packed" caption="Types of almonds">
+File:Mandorle sgusciate.jpg|Whole
+File:Almendras tostadas sin piel.jpg|Blanched, toasted almonds
+File:Almond slices.jpg|Blanched and sliced
+File:Bowl of chopped almonds no bg.png|Blanched and chopped&nbsp;(diced)
+File:Almond paste (Amandelspijs).jpg|Almond paste
+File:Rolling out the marzipan (11029638025).jpg|Marzipan dough
+</gallery>Bitter almonds can be processed to make [[Cookbook:Almond Extract|almond extract]], which is used as a flavoring.<ref name=":0" />
+
+== Selection and storage ==
+Almonds should be stored in an airtight container to prevent rancidity. They have a long shelf life at room temperature but will eventually become stale.  When frozen, they last for two or more years.
+
+== Techniques ==
+Blanching almonds is a way to get the brown skins off.  To blanch almonds at home, pour [[Cookbook:Boiling|boiling]] water over top, let them soak for several minutes, then use your fingers to slip them out of the skins.<ref name=":1">{{Cite book |last=Figoni |first=Paula I. |url=https://books.google.com/books?id=8ZpUDwAAQBAJ&newbks=0&hl=en |title=How Baking Works: Exploring the Fundamentals of Baking Science |date=2010-11-09 |publisher=John Wiley & Sons |isbn=978-0-470-39267-6 |language=en}}</ref> 
+
+If desired, you can toast almonds before using them in order to get a more complex flavor.<ref name=":1" />
+
+== Uses ==
+Almonds are widely used in patisserie and confectionery.<ref name=":4" /> Almond meal contributes moisture, flavor, and tenderness to cakes and doughs.<ref name=":1" />
+
+Almonds go well with [[Cookbook:Cherry|cherries]] and [[Cookbook:Chocolate|chocolate]].
+
+==Seasonality==
+{{Seasonality|Almonds|1|1|1|1|1|1|1|2|3|3|1|1}}
+Almonds have their peak in mid-summer and stay in season throughout the fall. However, since almonds (like most nuts and seeds) will easily store for a year, their growing season does not significantly impact their availability. Roasted and packaged almonds are available regardless of season, and fresh unprocessed almonds may be hard to find, even in season.
+
+== Recipes ==
+<div style="column-count:3">
+<categorytree mode="all"; hideprefix="always"; hideroot="on";>Recipes using almond</categorytree>
+</div>
+
+== References ==
+[[Category:Summer ingredients|Almond]]
+[[Category:Autumn ingredients|Almond]]
+[[Category:Nuts and seeds]]
